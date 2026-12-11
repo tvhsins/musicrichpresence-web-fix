@@ -1,10 +1,17 @@
 // ==UserScript==
 // @name         MusicRichPresence Web Fix
 // @namespace    https://github.com/tvhsins/musicrichpresence-web-fix
-// @version      1.0.0
+// @version      1.0.1
 // @description  fixes Vencord / Equicord MusicRichPresence fetches getting blocked by Discord web CSP
 // @author       tvhsins
 // @license      MIT
+// @tag          csp
+// @tag          discord
+// @tag          equicord
+// @tag          lastfm
+// @tag          listenbrainz
+// @tag          musicrichpresence
+// @tag          vencord
 // @match        https://discord.com/*
 // @match        https://ptb.discord.com/*
 // @match        https://canary.discord.com/*
